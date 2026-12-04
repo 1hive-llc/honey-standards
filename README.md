@@ -13,29 +13,28 @@ The standards have four layers. A lower layer may add rules but never contradict
    - [Command-line tools](guides/cli.md)
    - [Signers and agents](guides/signer-and-agents.md)
    - [Indexers](guides/indexer.md)
-4. **Repository guidance** (`AGENTS.md`, `CONTRIBUTING.md`) points to the layers above and adds only what is local to that repository.
+4. **Repository guidance** lives in a root `.honey` Markdown file that links to the applicable shared layers and adds local rules. `CONTRIBUTING.md` and `AGENTS.md` point to it.
 
 The [glossary](glossary.md) fixes the words members see.
 
 ## Using the standards in a repository
 
-Add a short section to the repository's `AGENTS.md` or contributing guide:
-
-```markdown
-This repository follows the Honey standards: principles, protocol layer and the <surface> guide.
-Local rules below add to them and never contradict them.
-```
+Use the [`.honey` format](dot-honey.md) to write repository guidance and add
+the two entry points.
 
 A pull request that cannot meet a rule says which rule and why, and the reviewer decides. A rule that keeps being waived is changed here rather than ignored.
 
 ## Related repositories
 
-- [honey-protocol](https://github.com/1hive-llc/honey-protocol): contracts.
-- [honey-cli](https://github.com/1hive-llc/honey-cli): command-line tool and signer.
+- [honey-app](https://github.com/1hive-llc/honey-app) — web app.
+- [honey-sdk](https://github.com/1hive-llc/honey-sdk) — shared protocol reads, verification, and unsigned actions.
+- [honey-cli](https://github.com/1hive-llc/honey-cli) — command-line tool and signer.
+- [honey-protocol](https://github.com/1hive-llc/honey-protocol) — contracts.
+- [honey-subgraph](https://github.com/1hive-llc/honey-subgraph) — governance event index.
 
 ## Contributing
 
-Propose a change with a pull request that states the problem, the rule, how it will be checked and which repositories it affects. Report security issues through the [security policy](SECURITY.md).
+See the [repository contributor guide](.honey) for local rules and checks.
 
 ## License
 
