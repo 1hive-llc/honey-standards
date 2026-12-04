@@ -1,0 +1,39 @@
+# Contributing to honey-standards
+
+## Honey standards
+
+[Principles](principles.md) and the [Protocol layer](protocol-layer.md) apply
+across Honey. The surface guides cover [web apps](guides/web-app.md),
+[command-line tools](guides/cli.md), [signers and agents](guides/signer-and-agents.md),
+and [indexers](guides/indexer.md). Use the [glossary](glossary.md) for
+member-facing terms. This file supplies this repository's layer 4.
+
+## Local rules
+
+Keep shared rules in their owning layer. Describe requirements in terms that
+implementers and reviewers can check. Use synthetic examples and keep
+deployment inputs and credentials out of the repository.
+
+## Set up and run checks
+
+Use Node.js 22 and npm.
+
+```sh
+npm ci
+npm run check
+npm audit --audit-level=high --omit=dev
+npm run test:leaks
+```
+
+The link check validates repository-local links offline. Maintainers can supply
+additional leak-scan patterns through the `LEAK_DENYLIST` environment variable.
+
+## Propose a change
+
+Explain the problem, the affected rule, how to check it, and which consuming
+repositories will need to update.
+
+## Security reporting
+
+Use the private reporting channel in [SECURITY.md](SECURITY.md). Include
+the affected version, impact, and redacted evidence in the private report.
