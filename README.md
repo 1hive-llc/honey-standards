@@ -7,7 +7,7 @@ Shared engineering standards for software built on Honey, the 1Hive governance s
 - **See it running:** [preview.1hive.org](https://preview.1hive.org) is the Honey app on a test DAO. It uses DEMOHNY, a test token with no value. Wallets that held HNY on 28 November 2026 received some; if yours didn't, ask in the 1Hive Discord.
 - **Using an agent?** Point it at this repository and have it read [`.honey`](.honey) first. It lists the commands, checks and rules for working here.
 - **Found a problem or have an idea?** [Open an issue](https://github.com/1hive-llc/honey-standards/issues/new/choose) in this repository. Bugs, confusing wording and ideas are all welcome.
-- **Want to change something?** Read [CONTRIBUTING.md](CONTRIBUTING.md). Every pull request needs one maintainer review.
+- **Want to change something?** Read [CONTRIBUTING.md](CONTRIBUTING.md). A pull request merges once CI passes. Changes to CI and repository rules also need a maintainer review (see [CODEOWNERS](.github/CODEOWNERS)).
 
 ## How the standards are organised
 
